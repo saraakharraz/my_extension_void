@@ -1,0 +1,11 @@
+---
+triple:          'x86_64-apple-darwin'
+binary-path:     '.libs/my_extension_void.so'
+relocations:
+  - { offset: 0x26, size: 0x8, addend: 0x0, symName: _get_module, symObjAddr: 0x0, symBinAddr: 0xED0, symSize: 0x10 }
+  - { offset: 0x4D, size: 0x8, addend: 0x0, symName: _my_extension_void_module_entry, symObjAddr: 0xF0, symBinAddr: 0x2010, symSize: 0x0 }
+  - { offset: 0x2089, size: 0x8, addend: 0x0, symName: _my_extension_void_functions, symObjAddr: 0x90, symBinAddr: 0x1010, symSize: 0x0 }
+  - { offset: 0x20BA, size: 0x8, addend: 0x0, symName: _arginfo_void_say_hello, symObjAddr: 0x1A0, symBinAddr: 0xF80, symSize: 0x0 }
+  - { offset: 0x20D4, size: 0x8, addend: 0x0, symName: _get_module, symObjAddr: 0x0, symBinAddr: 0xED0, symSize: 0x10 }
+  - { offset: 0x20ED, size: 0x8, addend: 0x0, symName: _zif_void_say_hello, symObjAddr: 0x10, symBinAddr: 0xEE0, symSize: 0x25 }
+...
